@@ -64,7 +64,7 @@ def require_user():
 
 @app.get("/")
 def index():
-    return send_from_directory("static", "index.html")
+    return send_from_directory(".", "index.html")
 
 @app.get("/api/state")
 def state():
